@@ -1,0 +1,552 @@
+
+/*GENERAL STYLING*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #011307;
+    line-height: 1.6;
+    background: #f8faf6;
+}
+
+html {
+    scroll-padding-top: 80px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    font-size: 2.2rem;
+    color: #1d422d;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #6b776e;
+}
+
+.btn {
+    display: inline-block;
+    background: #e1a83a;
+    color: #172d20;
+    padding: 13px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #c88b1d;
+    transform: translateY(-2px);
+}
+
+
+/*NAVIGATION BAR*/
+
+header {
+    background: #042717;
+    color: rgb(224, 189, 72);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+.navbar {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #e9b64f;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e9b64f;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/*HOMEPAGE / HERO SECTION */
+
+.hero {
+    min-height: 620px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+       url(./Images/Hikers.jfif)
+        center/cover;
+
+    display: flex;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+.hero h1 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.hero .btn {
+    margin: 5px;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #153b29;
+}
+
+
+/* ABOUT SECTION */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-image img {
+    height: 420px;
+    border-radius: 10px;
+}
+
+.about-text h2 {
+    color: #1d422d;
+    font-size: 2rem;
+    margin-bottom: 18px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #273a2b;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 13px;
+    margin-top: 25px;
+
+    }
+   
+
+.feature {
+    background: #edf3eb;
+    padding: 15px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+
+/*HIKING TRAILS*/
+
+.trails {
+    background: #edf3eb;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card img {
+    height: 220px;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card-content h3 {
+    color: #1d422d;
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    color: #6b776e;
+    margin-bottom: 12px;
+    font-size: 0.95rem;
+}
+
+.tag {
+    display: inline-block;
+    background: #e6f0e5;
+    color: #1d6639;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+
+/*UPCOMING EVENTS */
+
+.event-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.event {
+    display: flex;
+    gap: 20px;
+    padding: 22px;
+    background: white;
+    border-left: 5px solid #e1a83a;
+    border-radius: 7px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.event-date {
+    background: #153b29;
+    color: white;
+    padding: 15px;
+    min-width: 75px;
+    text-align: center;
+    border-radius: 6px;
+    align-self: flex-start;
+}
+
+.event-date strong {
+    display: block;
+    font-size: 1.5rem;
+}
+
+.event-details h3 {
+    color: #1d422d;
+    margin-bottom: 8px;
+}
+
+.event-details p {
+    color: #6b776e;
+    font-size: 0.9rem;
+}
+
+
+/*RECOMMENDED GEAR */
+
+.gear {
+    background: #edf3eb;
+}
+
+.gear-icon {
+    font-size: 2.8rem;
+    margin-bottom: 12px;
+}
+
+.gear-card {
+    padding: 25px;
+    background: white;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.05);
+}
+
+.gear-card h3 {
+    color: #1d422d;
+    margin-bottom: 8px;
+}
+
+.gear-card p {
+    color: #6b776e;
+    font-size: 0.9rem;
+}
+
+
+/* SAFETY SECTION */
+
+.safety-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.safety-item {
+    padding: 25px;
+    background: #edf3eb;
+    border-radius: 8px;
+}
+
+.safety-item h3 {
+    color: #1d422d;
+    margin-bottom: 12px;
+}
+
+.safety-item p {
+    color: #6b776e;
+}
+
+
+/* MEMBERSHIP AND CONTACT */
+
+.membership {
+    background: #014126;
+    color: white;
+}
+
+.membership .section-title h2,
+.membership .section-title p {
+    color: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-info h3 {
+    color: #e9b64f;
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+.contact-form {
+    background: white;
+    color: #26352b;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.contact-form h3 {
+    margin-bottom: 20px;
+    color: #1d422d;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #d4ddd4;
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.contact-form .btn {
+    width: 100%;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #102b1d;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+}
+
+footer p {
+    color: #c5d1c7;
+    font-size: 0.9rem;
+}
+
+
+/* SCROLL TO TOP BUTTON */
+
+#scrollTop {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background: #e1a83a;
+    color: #153b29;
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+    transition: 0.3s;
+}
+
+#scrollTop:hover {
+    background: rgb(18, 63, 38);
+    transform: translateY(-4px);
+}
+
+
+/* RESPONSIVE DESIGN - TABLETS */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 0.8rem;
+    }
+
+    .card-grid,
+    .safety-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* RESPONSIVE DESIGN - MOBILE */
+
+@media (max-width: 700px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: #146b42;
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 1rem;
+    }
+
+    .about-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card-grid,
+    .event-list,
+    .safety-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 300px;
+    }
+
+    .section {
+        padding: 60px 0;
+    }
+
+    .section-title h2 {
+        font-size: 1.8rem;
+    }
+
+    .hero {
+        min-height: 550px;
+    }
+
+    .event {
+        gap: 12px;
+    }
+
+}

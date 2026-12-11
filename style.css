@@ -56,6 +56,7 @@ img {
 }
 
 .btn {
+    background-image: url("./Images/Hikers%20Exploring%20Mountain%20Trail.jfif");
     display: inline-block;
     background: #e1a83a;
     color: #172d20;
@@ -131,7 +132,7 @@ header {
 
     background:
         linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
-       url(./Images/Hikers\ Exploring\ Mountain\ Trail.jfif)
+      
         center/cover;
 
     display: flex;

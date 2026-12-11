@@ -133,15 +133,19 @@ header {
 .hero {
     min-height: 620px;
 
-    background: url("./Images/hikers.jpg");
-        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), center/cover;
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("./images/hikers.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
     display: flex;
     align-items: center;
     color: white;
     text-align: center;
 }
-
 .hero-content {
     max-width: 800px;
     margin: auto;
